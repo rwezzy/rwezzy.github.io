@@ -1,0 +1,88 @@
+/* Neutral charcoal beneath translucent surfaces and restrained coloured light. */
+html[data-theme="dark"] body.studio-site {
+ --green:#ff8a2b; --teal:#a3e4cd; --turq:#91ddea;
+ --pink:#d5b4ef; --blue:#a8c8f4;
+ background-color:#0e0e0f;
+ background-image:radial-gradient(ellipse at 78% 30%,#a3e4cd08,transparent 42%),radial-gradient(ellipse at 18% 80%,#b7a0f408,transparent 45%);
+ background-attachment:fixed;
+}
+html[data-theme="dark"] body.studio-site .s-header { background:#0e0e0fd9!important; backdrop-filter:blur(18px) saturate(1.15); -webkit-backdrop-filter:blur(18px) saturate(1.15); border-bottom-color:#ffffff20!important; }
+html[data-theme="dark"] body.studio-site :is(.s-name-dot,.s-cross) { color:#ff8a2b!important; }
+html[data-theme="dark"] body.studio-site .s-live-dot { background:#ff8a2b; box-shadow:0 0 0 4px #ff8a2b12,0 0 14px #ff8a2b45; }
+html[data-theme="dark"] body.studio-site .s-nav a.is-current::after { background:#ff8a2b; box-shadow:0 0 10px #ff8a2b42; }
+html[data-theme="dark"] body.studio-site :is(.s-home-links a,.s-object-links a,.s-object-links button,.s-contact-link,.plaque-guide button,.s-section-tile,.s-responsibility-grid article,.s-theme-toggle) {
+ background:linear-gradient(135deg,#ffffff0d,#ffffff03 62%),#17171988!important;
+ border-color:#ffffff30!important; border-top-color:#ffffff55!important;
+ box-shadow:inset 0 1px 0 #ffffff0d,0 10px 24px -20px #000b!important;
+ backdrop-filter:blur(14px) saturate(1.2); -webkit-backdrop-filter:blur(14px) saturate(1.2);
+}
+html[data-theme="dark"] body.studio-site .s-home-links .s-resume-link { background:linear-gradient(135deg,#bbf5de,#8ed7be)!important; color:#14241e!important; border-color:#c5ffe7!important; box-shadow:0 0 22px -12px #a3e4cd88!important; }
+html[data-theme="dark"] body.studio-site :is(.s-home-links a,.s-object-links a,.s-object-links button,.s-contact-link,.plaque-guide button,.s-section-tile,.s-theme-toggle):hover {
+ background:linear-gradient(135deg,#ff8a2b16,#a3e4cd08),#191b1bcc!important;
+ border-color:#ff8a2b88!important; box-shadow:inset 0 1px 0 #ffd4af30,0 0 24px -12px #ff8a2b40!important;
+}
+html[data-theme="dark"] body.studio-site .s-reader-frost { background:#0e0e0fbf!important; backdrop-filter:blur(12px) saturate(1.15); -webkit-backdrop-filter:blur(12px) saturate(1.15); }
+html[data-theme="dark"] body.studio-site .s-reader-frost::before { background:radial-gradient(ellipse at 8% 35%,#b6a0f41c,transparent 45%),radial-gradient(ellipse at 87% 72%,#a3e4cd13,transparent 44%); }
+html[data-theme="dark"] body.studio-site .s-reader-frost::after { border-color:#ffffff16; border-top-color:#ffffff35; box-shadow:inset 0 1px 0 #ffffff08; }
+html[data-theme="dark"] body.studio-site[data-surface="frame"] .s-reader-frost { background:#0e0e0f!important; backdrop-filter:none; -webkit-backdrop-filter:none; }
+html[data-theme="dark"] body.studio-site .s-reader .s-content-root { --bg:#0e0e0f; --bg-2:#1d1d20; --card:#1d1d20; --green:#ff8a2b; --teal:#a3e4cd; --turq:#91ddea; --pink:#d5b4ef; --blue:#a8c8f4; }
+html[data-theme="dark"] body.studio-site .s-section-tile:nth-child(3n+2) { border-top-color:#d5b4ef66!important; }
+html[data-theme="dark"] body.studio-site .s-section-tile:nth-child(3n) { border-top-color:#91ddea66!important; }
+html[data-theme="dark"] body.studio-site :is(.s-section-arrow,.s-section-number) { color:#ff8a2b!important; }
+/* Repeat the active-tab lime through small navigational details. */
+html[data-theme="dark"] body.studio-site :is(.s-home-description a,.s-mode-link,.plaque-guide-arrow,.s-cross,.s-lead-index,.s-project-index .s-index-number) { color:#ff8a2b!important; }
+html[data-theme="dark"] body.studio-site .s-content-root a:not(.pill):not(.s-section-tile):not(.s-gallery-tile) { text-decoration-color:#ff8a2b88; }
+html[data-theme="dark"] body.studio-site .s-content-root a:not(.pill):hover { color:#ff8a2b; text-decoration-color:#ff8a2b; }
+html[data-theme="dark"] body.studio-site :is(.s-back,.s-reader-footer a,.s-reader-footer button):hover { color:#ff8a2b!important; }
+html[data-theme="dark"] body.studio-site :is(.s-home-links a,.s-object-links a,.s-object-links button) svg { color:#ff8a2b; }
+html[data-theme="dark"] body.studio-site .s-home-links .s-resume-link svg { color:#14241e; }
+html[data-theme="dark"] body.studio-site :focus-visible { outline-color:#ff8a2b!important; }
+html[data-theme="dark"] body.studio-site input[type="range"] { accent-color:#ff8a2b; }
+html[data-theme="dark"] body.studio-site .s-gallery-filters button[aria-pressed="true"] { background:#ff8a2b!important; color:#18210f!important; border-color:#ff8a2b!important; }
+html[data-theme="dark"] body.studio-site .plaque-guide>svg :is(path.is-active,circle.is-active) { stroke:#ff8a2b; }
+/* Lime is the primary accent; mint remains in the quiet leader lines and cyan glass highlights. */
+html[data-theme="dark"] body.studio-site {
+ --preview-outline:#ff8a2b; --green:#ff8a2b; --teal:#ff8a2b;
+}
+html[data-theme="dark"] body.studio-site .s-home-links .s-resume-link {
+ background:linear-gradient(135deg,#ffb16b,#ff7a1f)!important;
+ border-color:#ffc18b!important; color:#26180e!important;
+ box-shadow:0 0 22px -12px #ff8a2b88!important;
+}
+html[data-theme="dark"] body.studio-site .s-theme-toggle { color:#ff8a2b!important; }
+html[data-theme="dark"] body.studio-site .desk-loading a { color:#ff8a2b; }
+html[data-theme="dark"] body.studio-site .desk-loading-ring { border-top-color:#ff8a2b; border-right-color:#ff8a2b; }
+html[data-theme="dark"] body.studio-site ::selection { background:#ff8a2b; color:#26180e; }
+html[data-theme="dark"] body.studio-site .s-reader .s-content-root { --teal:#ff8a2b; }
+/* The monogram frame is a selected backdrop just like the section plaques. */
+html[data-theme="dark"] body.studio-site.s-reading[data-surface="frame"] .s-scene-wrap { visibility:visible; }
+html[data-theme="dark"] body.studio-site[data-surface="frame"] .s-reader-frost { background:#0e0e0fbf!important; backdrop-filter:blur(12px) saturate(1.15); -webkit-backdrop-filter:blur(12px) saturate(1.15); }
+/* Keep the selected monogram present in both themes without washing out text. */
+body.studio-site.s-reading[data-surface="frame"] .s-scene-wrap { visibility:visible; }
+html:not([data-theme="dark"]) body.studio-site[data-surface="frame"] .s-reader-frost {
+ background:rgba(17,16,29,.83)!important; backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px);
+}
+html[data-theme="dark"] body.studio-site[data-surface="frame"] .s-reader-frost {
+ background:rgba(14,14,15,.88)!important; backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px);
+}
+
+/* Orange primary actions, with mint retained on lettering and leaders. */
+html[data-theme="dark"] body.studio-site .s-home-description a {color:#ff9b4a!important;}
+html[data-theme="dark"] body.studio-site .plaque-guide>svg path {stroke:#8acfb9;}
+html[data-theme="dark"] body.studio-site .plaque-guide>svg circle {fill:#b6f3d6;}
+
+/* Warm orange actions and restrained mint details on the ivory light canvas. */
+html[data-theme="light"] body.studio-site { --green:#ad450e; --teal:#28745e; --preview-outline:#d96822; }
+html[data-theme="light"] body.studio-site :is(.s-name-dot,.s-cross) { color:#e9681b; }
+html[data-theme="light"] body.studio-site .s-live-dot { background:#f47b26; box-shadow:0 0 0 4px #ff8a2b16; }
+html[data-theme="light"] body.studio-site .s-home-description a {color:#a74613!important;text-decoration-color:#d96822;}
+html[data-theme="light"] body.studio-site .s-home-links .s-resume-link {background:linear-gradient(135deg,#ffb16b,#ff8a2b)!important;color:#28190e!important;border-color:#e77423!important;}
+html[data-theme="light"] body.studio-site .s-home-links .s-resume-link svg {color:#28190e;}
+html[data-theme="light"] body.studio-site .s-nav a.is-current::after {background:#f47b26;}
+html[data-theme="light"] body.studio-site .plaque-guide>svg path {stroke:#6caa96;}
+html[data-theme="light"] body.studio-site .plaque-guide>svg circle {fill:#397b66;}
+html[data-theme="light"] body.studio-site .plaque-guide button {color:#263f35;border-color:#a3bdb1;background:linear-gradient(135deg,#ffffffcc,#e8f4edaa);}
+html[data-theme="light"] body.studio-site :is(.plaque-guide button,.s-home-links a,.s-object-links a,.s-object-links button,.s-theme-toggle):hover {border-color:#e87a31!important;background:#fff0e4!important;color:#72300e;}
+html[data-theme="light"] body.studio-site .s-theme-toggle {color:#9a400f;border-color:#cf916b;background:#fff9f3;}
+html[data-theme="light"] body.studio-site :focus-visible {outline-color:#d96822!important;}
+html[data-theme="light"] body.studio-site ::selection {background:#ffc18b;color:#28190e;}

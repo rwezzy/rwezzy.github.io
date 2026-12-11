@@ -1,0 +1,54 @@
+{
+  "sourceBytes": 3057172,
+  "derivedBytes": 1196360,
+  "meshes": [
+    {
+      "name": "link_base",
+      "triangles": 4636,
+      "vertices": 4543,
+      "stlBytes": 231884
+    },
+    {
+      "name": "link1",
+      "triangles": 3450,
+      "vertices": 2073,
+      "stlBytes": 172584
+    },
+    {
+      "name": "link2",
+      "triangles": 4140,
+      "vertices": 2281,
+      "stlBytes": 207084
+    },
+    {
+      "name": "link3",
+      "triangles": 12420,
+      "vertices": 7327,
+      "stlBytes": 621084
+    },
+    {
+      "name": "link4",
+      "triangles": 15046,
+      "vertices": 6663,
+      "stlBytes": 752384
+    },
+    {
+      "name": "link5",
+      "triangles": 10820,
+      "vertices": 4063,
+      "stlBytes": 541084
+    },
+    {
+      "name": "link6",
+      "triangles": 4956,
+      "vertices": 4178,
+      "stlBytes": 247884
+    },
+    {
+      "name": "vacuum_gripper_lite",
+      "triangles": 5662,
+      "vertices": 3230,
+      "stlBytes": 283184
+    }
+  ]
+}

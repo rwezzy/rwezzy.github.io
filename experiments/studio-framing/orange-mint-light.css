@@ -1,0 +1,15 @@
+/* Warm orange actions and restrained mint details on the ivory light canvas. */
+html[data-theme="light"] body.studio-site { --green:#ad450e; --teal:#28745e; --preview-outline:#d96822; }
+html[data-theme="light"] body.studio-site :is(.s-name-dot,.s-cross) { color:#e9681b; }
+html[data-theme="light"] body.studio-site .s-live-dot { background:#f47b26; box-shadow:0 0 0 4px #ff8a2b16; }
+html[data-theme="light"] body.studio-site .s-home-description a {color:#a74613!important;text-decoration-color:#d96822;}
+html[data-theme="light"] body.studio-site .s-home-links .s-resume-link {background:linear-gradient(135deg,#ffb16b,#ff8a2b)!important;color:#28190e!important;border-color:#e77423!important;}
+html[data-theme="light"] body.studio-site .s-home-links .s-resume-link svg {color:#28190e;}
+html[data-theme="light"] body.studio-site .s-nav a.is-current::after {background:#f47b26;}
+html[data-theme="light"] body.studio-site .plaque-guide>svg path {stroke:#6caa96;}
+html[data-theme="light"] body.studio-site .plaque-guide>svg circle {fill:#397b66;}
+html[data-theme="light"] body.studio-site .plaque-guide button {color:#263f35;border-color:#a3bdb1;background:linear-gradient(135deg,#ffffffcc,#e8f4edaa);}
+html[data-theme="light"] body.studio-site :is(.plaque-guide button,.s-home-links a,.s-object-links a,.s-object-links button,.s-theme-toggle):hover {border-color:#e87a31!important;background:#fff0e4!important;color:#72300e;}
+html[data-theme="light"] body.studio-site .s-theme-toggle {color:#9a400f;border-color:#cf916b;background:#fff9f3;}
+html[data-theme="light"] body.studio-site :focus-visible {outline-color:#d96822!important;}
+html[data-theme="light"] body.studio-site ::selection {background:#ffc18b;color:#28190e;}

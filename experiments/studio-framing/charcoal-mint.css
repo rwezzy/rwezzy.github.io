@@ -1,0 +1,41 @@
+/* Colour experiment. The approved rectangular layout remains untouched. */
+body.studio-site {
+ --bg:#121617; --bg-2:#1b2223; --card:#1b2223;
+ --ink:#edf4f1; --ink-2:#c1ceca; --ink-3:#a0b3ad;
+ --line:#334441; --line-2:#4d6961;
+ --green:#a3e4cd; --teal:#a3e4cd; --turq:#a3e4cd;
+ --green-l:#243c34; --preview-outline:#a3e4cd; --preview-border:#4d6961;
+ background:#121617; color:#edf4f1; color-scheme:dark;
+}
+body.studio-site .s-header { background:#121617ed!important; border-color:#334441!important; }
+body.studio-site :is(.s-brand,.s-introduction h1,.s-discover,.s-selection-label b,.s-nav a:hover,.s-nav a.is-current) { color:#edf4f1!important; }
+body.studio-site :is(.s-home-description,.s-location,.s-location span,.s-eyebrow,.s-nav a,.s-scene-label,.s-scene-label span,.s-selection-label,.s-scene-status,.s-home-footer,.s-clocks b,#s-motion,.s-alias) { color:#aebfba!important; }
+body.studio-site :is(.s-name-dot,.s-cross,.s-home-description a,.s-mode-link,.plaque-guide-arrow) { color:#a3e4cd!important; }
+body.studio-site .s-live-dot { background:#a3e4cd; box-shadow:0 0 0 4px #243c34; }
+body.studio-site .s-introduction p:not(.s-home-description),body.studio-site .s-introduction p strong { color:#c1ceca!important; }
+body.studio-site :is(.s-selection,.s-arrow-circle) { border-color:#334441; }
+body.studio-site :is(.s-home-links a,.s-object-links a,.s-object-links button,.s-contact-link,.plaque-guide button) {
+ background:#1b2223!important; color:#edf4f1!important; border:1px solid #4d6961!important; box-shadow:none!important;
+}
+body.studio-site .s-home-links .s-resume-link { background:#a3e4cd!important; border-color:#a3e4cd!important; color:#14241e!important; }
+body.studio-site :is(.s-home-links a,.s-object-links a,.s-object-links button,.s-contact-link,.plaque-guide button):hover {
+ background:#283b34!important; color:#d7ffef!important; border-color:#a3e4cd!important;
+}
+body.studio-site .plaque-guide>svg :is(path,circle) { stroke:#79ae9c; }
+body.studio-site .plaque-guide>svg circle { fill:#a3e4cd; }
+body.studio-site .s-nav a.is-current::after { background:#a3e4cd; }
+body.studio-site :focus-visible { outline-color:#a3e4cd!important; }
+body.studio-site ::selection { background:#a3e4cd; color:#14241e; }
+body.studio-site .desk-loading,body.studio-site .s-fallback { background:#121617; color:#edf4f1; border-color:#334441; }
+body.studio-site .desk-loading>span:not(.desk-loading-ring),body.studio-site .s-fallback small { color:#aebfba; }
+body.studio-site .desk-loading a { color:#a3e4cd; }
+body.studio-site .desk-loading-ring { border-color:#334441; border-top-color:#a3e4cd; border-right-color:#a3e4cd; }
+body.studio-site .s-reader-frost { background:#121617e8!important; }
+body.studio-site .s-reader-frost::before { background:none; }
+body.studio-site .s-reader-frost::after { border-color:#334441; box-shadow:none; }
+body.studio-site .s-reader .s-content-root { --bg:#121617; --bg-2:#1b2223; --card:#1b2223; --ink:#edf4f1; --ink-2:#c1ceca; --ink-3:#a0b3ad; --green:#a3e4cd; --teal:#a3e4cd; --turq:#a3e4cd; --line:#334441; --line-2:#4d6961; }
+body.studio-site :is(.s-section-tile,.s-responsibility-grid article) { background:#1b2223; border-color:#334441; box-shadow:none; }
+body.studio-site .s-section-tile:hover { background:#24362f; border-color:#a3e4cd; }
+body.studio-site :is(.s-section-description,.s-section-number,.s-section-arrow,.s-reader-toolbar,.s-back,.s-reader-footer,.s-reader-footer a,.s-reader-footer button) { color:#c1ceca!important; }
+body.studio-site[data-surface="notebook"] .s-content-root { background:#121617; color:#edf4f1; }
+body.studio-site[data-surface="notebook"] .contact :is(h2,p) { color:#edf4f1!important; }
